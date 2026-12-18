@@ -1,0 +1,11 @@
+[
+  {
+    "wpm": 53.2,
+    "accuracy": 40.8,
+    "correctChars": 42,
+    "incorrectChars": 61,
+    "totalChars": 103,
+    "elapsedSeconds": 23.2,
+    "date": "2026-12-18T13:37:19.477Z"
+  }
+]
